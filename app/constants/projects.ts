@@ -38,4 +38,11 @@ export const PROJECTS: Project[] = [
     tech: ['Next.js', 'NestJS', 'PostgreSQL', 'Prisma', 'OpenAI API'],
     url: 'https://redline-tau-eight.vercel.app/',
   },
+  {
+    title: 'Aqel Academy',
+    date: 'Oct 2026',
+    image: 'projects/aqelacademy.jpg',
+    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Cloudflare Workers', 'Resend'],
+    url: 'https://aqelacademy.com/',
+  },
 ];
