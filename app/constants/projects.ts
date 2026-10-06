@@ -3,13 +3,6 @@ import { Project } from "../types";
 // TODO: Move this to API
 export const PROJECTS: Project[] = [
   {
-    title: 'παλιγγενεσία',
-    date: 'Feb 2025',
-    image: 'projects/palingenesis.jpg',
-    tech: ['JavaScript', 'Canvas API', 'Cloudflare Workers'],
-    url: 'https://palingenesis.aannaelj.workers.dev/',
-  },
-  {
     title: 'TTU Clinic',
     date: 'Sep 2025',
     image: 'projects/ttu.jpg',
