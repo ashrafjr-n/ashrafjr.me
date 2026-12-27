@@ -55,7 +55,12 @@ const TimelinePoint = ({ point, diff }: { point: WorkTimelinePoint, diff: number
             <Text {...titleProps} fontSize={0.6} maxWidth={3} position={[0, -diff / 2, 0]}>
               {point.title}
             </Text>
-            <Text {...textProps} fontSize={0.2} position={[0, -0.4 - diff, 0]}>
+            {/* Too long for a phone: wraps down from the same first line. */}
+            <Text
+              {...textProps}
+              fontSize={0.2}
+              position={[0, (isMobile ? -0.28 : -0.4) - diff, 0]}
+              {...(isMobile && { maxWidth: 2.7, anchorY: 'top' })}>
               {point.subtitle}
             </Text>
           </group>
