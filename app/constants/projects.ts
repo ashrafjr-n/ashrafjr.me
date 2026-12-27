@@ -25,13 +25,6 @@ export const PROJECTS: Project[] = [
     inProgress: true,
   },
   {
-    title: 'RedLine',
-    date: 'Sep 2026',
-    image: 'projects/redline.jpg',
-    tech: ['Next.js', 'NestJS', 'PostgreSQL', 'Prisma', 'OpenAI API'],
-    url: 'https://redline-tau-eight.vercel.app/',
-  },
-  {
     title: 'Aqel Academy',
     date: 'Oct 2026',
     image: 'projects/aqelacademy.jpg',
