@@ -10,13 +10,6 @@ export const PROJECTS: Project[] = [
     url: 'https://github.com/ashrafjr-n/avenor',
   },
   {
-    title: 'TTU Clinic',
-    date: 'Sep 2025',
-    image: 'projects/ttu.jpg',
-    tech: ['Laravel', 'PHP', 'Alpine.js', 'Tailwind CSS', 'Chart.js'],
-    url: 'https://github.com/ashrafjr-n/TTU',
-  },
-  {
     title: 'Vecto',
     date: 'Jul 2026',
     image: 'projects/vecto.jpg',
