@@ -227,7 +227,7 @@ const ProjectTile = ({ project, index, position, rotation, activeId, onClick, da
     e.stopPropagation();
     if (!isMobile && isProjectSectionActive) {
       setDesktopHovered(true);
-      document.body.style.cursor = 'pointer';
+      if (project.url) document.body.style.cursor = 'pointer';
     }
   };
 
