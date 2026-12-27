@@ -31,4 +31,11 @@ export const PROJECTS: Project[] = [
     tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Cloudflare Workers', 'Resend'],
     url: 'https://aqelacademy.com/',
   },
+  {
+    title: 'MIMAR',
+    date: 'Nov 2026',
+    image: 'projects/mimar.jpg',
+    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Python', 'OpenCV', 'Docker'],
+    inProgress: true,
+  },
 ];
