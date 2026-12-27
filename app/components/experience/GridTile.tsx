@@ -51,9 +51,9 @@ const GridTile = (props: GridTileProps) => {
     if (isMobile && titleRef.current) {
       const isWork = id === 'work';
       gsap.to(titleRef.current, {
-        fontSize: 0.13,
+        fontSize: 0.17,
         maxWidth: 4,
-        color: isWork ? '#FFF' : '#888',
+        color: '#FFF',
         letterSpacing: 0.4,
       });
       gsap.to(titleRef.current.position, {
