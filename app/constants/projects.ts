@@ -20,7 +20,7 @@ export const PROJECTS: Project[] = [
     title: 'Edenic World',
     date: 'Aug 2026',
     image: 'projects/edenic-world.jpg',
-    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Zustand'],
+    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PixiJS', 'Zustand'],
     url: 'https://eden.edenictoys.com/',
     inProgress: true,
   },
