@@ -69,6 +69,7 @@ const GridTile = (props: GridTileProps) => {
     if (isMobile && titleRef.current) {
       /* eslint-disable  @typescript-eslint/no-explicit-any */
       (titleRef.current as any).fillOpacity = d;
+      (titleRef.current as any).outlineOpacity = d * 0.8;
     }
   });
 
@@ -152,6 +153,8 @@ const GridTile = (props: GridTileProps) => {
     color: 'white',
     textAlign: textAlign,
     fillOpacity: 0,
+    // Phones: a soft dark halo, the paintings behind are bright in places.
+    ...(isMobile && { outlineColor: 'black', outlineBlur: 0.06, outlineOpacity: 0 }),
   };
 
   const onPointerOver = () => {
