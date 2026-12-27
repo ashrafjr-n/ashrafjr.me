@@ -21,7 +21,7 @@ export const PROJECTS: Project[] = [
     date: 'Aug 2026',
     image: 'projects/edenic-world.jpg',
     tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Zustand'],
-    url: 'https://edenic-wrold.vercel.app/',
+    url: 'https://eden.edenictoys.com/',
     inProgress: true,
   },
   {
