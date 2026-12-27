@@ -17,13 +17,6 @@ export const PROJECTS: Project[] = [
     url: 'https://vecto.aannaelj.workers.dev/',
   },
   {
-    title: 'REJOX',
-    date: 'Jul 2026',
-    image: 'projects/rejox.jpg',
-    tech: ['TypeScript', 'React', 'Python', 'FastAPI', 'Gemini', 'Docker'],
-    url: 'https://github.com/ashrafjr-n/REJOX',
-  },
-  {
     title: 'Edenic World',
     date: 'Aug 2026',
     image: 'projects/edenic-world.jpg',
