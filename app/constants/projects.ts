@@ -35,7 +35,7 @@ export const PROJECTS: Project[] = [
     title: 'MIMAR',
     date: 'Nov 2026',
     image: 'projects/mimar.jpg',
-    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Python', 'OpenCV', 'Docker'],
+    tech: ['Computer Vision', 'OpenCV', 'OCR', 'ONNX Runtime', 'Python', 'Next.js', 'TypeScript'],
     inProgress: true,
   },
 ];
