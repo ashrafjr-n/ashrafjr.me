@@ -3,7 +3,7 @@ import { Edges, MeshPortalMaterial, Text, TextProps, useScroll } from '@react-th
 import { useFrame, useThree } from '@react-three/fiber';
 import { usePortalStore } from '@stores';
 import gsap from "gsap";
-import { useEffect, useRef } from 'react';
+import { useRef } from 'react';
 import { isMobile } from 'react-device-detect';
 import * as THREE from 'three';
 import { TriangleGeometry } from './Triangle';
@@ -33,6 +33,16 @@ const HideWhileHidden = ({ tile }: { tile: React.RefObject<THREE.Object3D | null
   return null;
 };
 
+/**
+ * Phones: the desktop hover title (two tight lines), in its triangle's outer
+ * corner. The sizes look equal on screen (ABOUT ASHRAF's tile is closer) and
+ * fit a 9:20 screen without crossing the diagonal between the tiles.
+ */
+const PHONE_TITLES: Record<string, Partial<TextProps>> = {
+  work: { fontSize: 0.41, anchorX: 'left', position: [-0.13, -1.7, 0.4] },
+  projects: { fontSize: 0.45, anchorX: 'right', position: [0.3, 0.76, 0.4] },
+};
+
 // TODO: Rename this
 const GridTile = (props: GridTileProps) => {
   const titleRef = useRef<THREE.Group>(null);
@@ -45,24 +55,6 @@ const GridTile = (props: GridTileProps) => {
   const isActive = usePortalStore((state) => state.activePortalId === id);
   const activePortalId = usePortalStore((state) => state.activePortalId);
   const data = useScroll();
-
-  useEffect(() => {
-    // Hanlde the hover box and title animation for mobile.
-    if (isMobile && titleRef.current) {
-      const isWork = id === 'work';
-      gsap.to(titleRef.current, {
-        fontSize: 0.17,
-        maxWidth: 4,
-        color: '#FFF',
-        letterSpacing: 0.4,
-      });
-      gsap.to(titleRef.current.position, {
-        x: isWork ? 1: -1,
-        y: isWork ? -1.7 : 1.5,
-        duration: 0.5,
-      });
-    }
-  }, []);
 
   useFrame(() => {
     const d = data.range(0.95, 0.05);
@@ -154,7 +146,7 @@ const GridTile = (props: GridTileProps) => {
     textAlign: textAlign,
     fillOpacity: 0,
     // Phones: a soft dark halo, the paintings behind are bright in places.
-    ...(isMobile && { outlineColor: 'black', outlineBlur: 0.06, outlineOpacity: 0 }),
+    ...(isMobile && { outlineColor: 'black', outlineBlur: 0.06, outlineOpacity: 0, ...PHONE_TITLES[id] }),
   };
 
   const onPointerOver = () => {
