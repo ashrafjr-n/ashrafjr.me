@@ -36,6 +36,7 @@ export const PROJECTS: Project[] = [
     date: 'Nov 2026',
     image: 'projects/mimar.jpg',
     tech: ['Computer Vision', 'OpenCV', 'OCR', 'ONNX Runtime', 'Python', 'Next.js', 'TypeScript'],
+    url: 'https://mimarai.app/en',
     inProgress: true,
   },
 ];
