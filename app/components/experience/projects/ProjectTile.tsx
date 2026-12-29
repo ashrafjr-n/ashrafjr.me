@@ -38,8 +38,8 @@ const LEFT = -WIDTH / 2 + 0.25;
 const TITLE_SIZE = 0.36;
 const TITLE_ROOM = 3.4;
 
-/** IN PROGRESS: a pill on the screenshot's top-right corner. */
-const BADGE_WIDTH = 1.1;
+/** IN DEVELOPMENT: a pill on the screenshot's top-right corner. */
+const BADGE_WIDTH = 1.36;
 const BADGE_HEIGHT = 0.26;
 
 /** The technology pills shown on hover, below the band. */
@@ -196,7 +196,7 @@ const ProjectTile = ({ project, index, position, rotation, activeId, onClick, da
     }
   }, [isProjectSectionActive]);
 
-  // The IN PROGRESS dot breathes.
+  // The IN DEVELOPMENT dot breathes.
   useEffect(() => {
     if (!dotRef.current) return;
     const pulse = gsap.to(dotRef.current.scale, { x: 1.6, y: 1.6, duration: 0.8, repeat: -1, yoyo: true, ease: 'sine.inOut' });
@@ -289,7 +289,7 @@ const ProjectTile = ({ project, index, position, rotation, activeId, onClick, da
               <meshBasicMaterial color="#4c6ef5" toneMapped={false} />
             </mesh>
             <Text font={FONT} color="#8da2ff" fontSize={0.095} letterSpacing={0.15} anchorX="left" anchorY="middle" position={[-BADGE_WIDTH / 2 + 0.26, 0, 0.01]}>
-              IN PROGRESS
+              IN DEVELOPMENT
             </Text>
           </group>
         )}
