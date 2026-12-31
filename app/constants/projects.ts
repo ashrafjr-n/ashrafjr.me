@@ -4,7 +4,7 @@ import { Project } from "../types";
 export const PROJECTS: Project[] = [
   {
     title: 'REJOX',
-    date: 'Oct 2026',
+    date: 'Feb 2026',
     image: 'projects/rejox.jpg',
     tech: ['React', 'TypeScript', 'Vite', 'Python', 'FastAPI', 'Expo'],
     url: 'https://github.com/ashrafjr-n/REJOX',
