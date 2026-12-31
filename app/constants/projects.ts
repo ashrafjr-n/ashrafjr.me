@@ -3,11 +3,11 @@ import { Project } from "../types";
 // TODO: Move this to API
 export const PROJECTS: Project[] = [
   {
-    title: 'AVENOR',
-    date: 'Dec 2026',
-    image: 'projects/avenor.jpg',
-    tech: ['Claude Agent SDK', 'Claude Code', 'Node.js', 'JavaScript', 'Playwright'],
-    url: 'https://github.com/ashrafjr-n/avenor',
+    title: 'REJOX',
+    date: 'Oct 2026',
+    image: 'projects/rejox.jpg',
+    tech: ['React', 'TypeScript', 'Vite', 'Python', 'FastAPI', 'Expo'],
+    url: 'https://github.com/ashrafjr-n/REJOX',
   },
   {
     title: 'Vecto',
